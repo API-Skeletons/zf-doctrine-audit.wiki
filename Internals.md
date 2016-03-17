@@ -45,4 +45,4 @@ Factories and Initializers
 
 In order to keep all the audit initializers out of the core service_manager config the classes used in zf-doctrine-audit use a single abstract factory.  This abstract factory is in the core service_manager.  
 
-There is one Initializer registered in the service_manager: (Revision Comment)[Revision Comment].
+There is one Initializer registered in the service_manager: [Revision Comment](Revision Comment).
