@@ -15,7 +15,7 @@ Not So Basic
 [Epoch](epoch)
 
 
-The Details
+Advanced
 -----------
 [Audit Schema](Audit Schema)
 
