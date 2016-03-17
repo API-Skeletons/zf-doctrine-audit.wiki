@@ -32,7 +32,7 @@ Audit Object Manager
 
 The audit object manager is no different than a standard object manager.  For all intents and purposes the audit object manager simply manages a different set of entities than those being audited.  The LogRevision ties them together.  This approach provides you with full access to Doctrine for query building and everything else.  You could even write event an EventListener for the audit object manager.
 
-For the (Audit Schema)[Audit Schema] all the classes are concrete and no dynamic relations are created.  The entity class definitions and XML metadata are included.  
+For the [Audit Schema](Audit Schema) all the classes are concrete and no dynamic relations are created.  The entity class definitions and XML metadata are included.  
 
 ZF\Doctrine\Audit\RevisionEntity\AbstractAudit
 ----------------------------------------------
