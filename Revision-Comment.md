@@ -1,5 +1,5 @@
 To create a comment for a revision
-```
+```php
 $revisionComment = $serviceManager->get('ZF\Doctrine\Audit\Service\RevisionComment');
 
 $revisionComment->setMessage('This is an example commit/audit message');
