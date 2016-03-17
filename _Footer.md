@@ -1,1 +1,1 @@
-[zf-doctrine-audit](https://github.com/API-Skeletons/zf-doctrine-audit)
+&copy; 2016 API Skeletons [zf-doctrine-audit](https://github.com/API-Skeletons/zf-doctrine-audit) and released under the [MIT](https://github.com/API-Skeletons/zf-doctrine-audit/blob/master/LICENSE.txt) license.
