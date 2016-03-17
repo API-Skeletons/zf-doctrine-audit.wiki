@@ -25,3 +25,24 @@ LogRevision
 -----------
 
 The workhorse for auditing.  This listens to `onFlush` and `postFlush` on the target object manager events and creates the audit record for them.  Because of how this listens it cannot exist on the target object manager and this is why zf-doctrine-audit requires a separate object manager.
+
+
+Audit Object Manager
+====================
+
+The audit object manager is no different than a standard object manager.  For all intents and purposes the audit object manager simply manages a different set of entities than those being audited.  The LogRevision ties them together.  This approach provides you with full access to Doctrine for query building and everything else.  You could even write event an EventListener for the audit object manager.
+
+For the (Audit Schema)[Audit Schema] all the classes are concrete and no dynamic relations are created.  The entity class definitions and XML metadata are included.  
+
+ZF\Doctrine\Audit\RevisionEntity\AbstractAudit
+----------------------------------------------
+
+This class is used for all AuditAutoloader created classes as an abstract to inherit from.  
+
+
+Factories and Initializers
+==========================
+
+In order to keep all the audit initializers out of the core service_manager config the classes used in zf-doctrine-audit use a single abstract factory.  This abstract factory is in the core service_manager.  
+
+There is one Initializer registered in the service_manager: (Revision Comment)[Revision Comment].
