@@ -18,7 +18,7 @@ Edit the `entities` array in the config file with a list of the entities you're 
     'Db\Entity\Artist' => array(),
     'Db\Entity\Album' => array(),
 ];
-`
+```
 
 See [Configuration](Configuration) for more information on the other configuration options.
 
