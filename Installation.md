@@ -47,3 +47,8 @@ zf-doctrine-audit has four fixture tables which store information about the targ
 ```php
 php index.php zf-doctrine-audit:data-fixture:import
 ```
+
+Whoops
+------
+
+If you make a mistake in the process outlined on this page just drop your audit database, recreate, and start again.  None of the steps here act on your target database.
