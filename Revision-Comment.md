@@ -12,8 +12,10 @@ use ZF\Doctrine\Audit\Persistence;
 
 class IndexController extends StandardAutoloader implements
     Persistence\RevisionCommentAwareInterface
+    ...
 {
     use Persistence\RevisionCommentAwareTrait;
+    ...
 
     public function indexAction()
     {
