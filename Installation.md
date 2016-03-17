@@ -23,7 +23,7 @@ Edit the `entities` array in the config file with a list of the entities you're 
 See [Configuration](Configuration) for more information on the other configuration options.
 
 
-Audit Schema
+Schema
 -------------------
 
 The tools provided by [`doctrine/doctrine-orm-module`](https://github.com/doctrine/DoctrineModule) work only on the default object manager so `zf-doctrine-audit` has it's own schema-tool.  Before continuing your target object manager database must have all the tables in the schema in the database.
