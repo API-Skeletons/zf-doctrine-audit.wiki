@@ -6,20 +6,6 @@ Because zf-doctrine-audit requires it's own Object Manager the first step for in
 Your second object manager may exist on the same database as your target entities.  Because the entities it is responsible for are not on the default object manager both may exist and flush independently.  Optionally you may have a separate database or host for zf-doctrine-audit.
 
 
-Basic Configuration
--------------
-
-Copy `zf-doctrine-audit/config/zf-doctrine-audit.global.php.dist` to your project's autoload directory and rename to `zf-doctrine-audit.global.php`.  Ensure the `target_object_manager` is configured for your the entities you wish to audit.  Ensure `audit_object_manager` is configured for the new object manager you created.  Adjust the `audit_table_name_` `prefix` and `suffix`.  If you are only using one database then you must specify a `prefix` or `suffix`.
-
-Edit the `entities` array in the config file with a list of the entities you're going to audit.  For now you may just specify the entity names:
-
-```php
-'entities' => [
-    'Db\Entity\Artist' => array(),
-    'Db\Entity\Album' => array(),
-];
-```
-
 See [Configuration](Configuration) for more information on the other configuration options.
 
 
