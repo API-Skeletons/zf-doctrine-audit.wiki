@@ -9,3 +9,5 @@ The Basics
 The Details
 -----------
 [Audit Schema](Audit Schema)
+
+[Audit Internals](Audit Internals]
