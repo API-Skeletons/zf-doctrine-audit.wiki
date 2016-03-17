@@ -28,7 +28,7 @@ mysql -u audit -p123 audit < audit_schema.sql
 Fixtures
 --------
 
-zf-doctrine-audit has four fixture tables which store information about the target and audit databases.  Before you start auditing you must create your fixtures.  This command does act directly on the audit database.
+zf-doctrine-audit has four fixture tables which store information about the target and audit databases.  Before you start auditing you must create your fixtures.  This command **does* act directly on the **audit database**.
 
 ```php
 php index.php zf-doctrine-audit:data-fixture:import
