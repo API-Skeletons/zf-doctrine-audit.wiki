@@ -1,4 +1,4 @@
-The core classes involved with auditing are registered at bootstrap from the Module.
+The core classes involved with auditing are registered at bootstrap from the [Module](https://github.com/API-Skeletons/zf-doctrine-audit/blob/master/Module.php#L40).
 ```php
 public function onBootstrap(MvcEvent $e)
 {
