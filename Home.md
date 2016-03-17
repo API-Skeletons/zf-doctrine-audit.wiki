@@ -47,4 +47,4 @@ return array(
 ```
 
 
-Continue to  [Installation](Installation)
+Continue to  [Configuration](Configuration)
