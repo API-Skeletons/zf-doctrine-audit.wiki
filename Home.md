@@ -47,5 +47,4 @@ return array(
 ```
 
 
-
-Begin with [Installation](Installation)
+Continue to  [Installation](Installation)
