@@ -61,5 +61,6 @@ Audit Entities
 
 For every target entity configured a [new entity and table](Audit Internals) is created for the audit object manager.  These audit entities mirror the column name and data type for each column in the target database and do **not** have the same referential integrity or indexes.  You may directly interact with these though the audit object manager.  To find a mapping use the AuditEntity relationship with TargetEntity.
 
+The primary key for each is revisionEntity_id compounded with the target table primary key(s).
 
-This diagram shows all entities involved with zf-doctrine-audit.  
+Each audit entity also has a field, revisionEntity_id, which maps to RevisionEntity.
