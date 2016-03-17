@@ -3,7 +3,7 @@ Global Config File
 
 Copy zf-doctrine-audit/config/zf-doctrine-audit.global.php.dist to your autoload directory.
 
-These options will exist in your `config/autoload/zf-doctrine-audit.global.php file in the `zf-doctrine-audit` section.
+These options will exist in your `config/autoload/zf-doctrine-audit.global.php` file in the `zf-doctrine-audit` section.
 
 `target_object_manager` - This is the service manager alias for the object manager you are auditing from.  
 
