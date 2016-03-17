@@ -19,7 +19,7 @@ This command will dump the schema diff for the audit object manager.  It does no
 php index.php zf-doctrine-audit:schema-tool:update
 ```
 
-If you are comfortable with the schema this tool creates then run it on your audit database:
+If you are comfortable with the schema this tool creates, then run it on your audit database:
 ```
 php index.php zf-doctrine-audit:schema-tool:update > audit_schema.sql
 mysql -u audit -p123 audit < audit_schema.sql
