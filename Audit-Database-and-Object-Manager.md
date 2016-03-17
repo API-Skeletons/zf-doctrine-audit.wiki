@@ -1,7 +1,7 @@
 Create Object Manager
 ---------------------
 
-Because zf-doctrine-audit requires it's own Object Manager the first step for installation is creating second object manager.  A good guide for doing it is found at [blog.tomhanderson.com](http://blog.tomhanderson.com/2016/03/zf2-doctrine-configure-second-object.html).
+Because zf-doctrine-audit requires it's own Object Manager the first step for installation is creating second object manager.  A good guide for doing this is found at [blog.tomhanderson.com](http://blog.tomhanderson.com/2016/03/zf2-doctrine-configure-second-object.html).
 
 Your second object manager may exist on the same database as your target entities.  Because the entities it is responsible for are not on the default object manager both may exist and flush independently.  Optionally you may have a separate database or host for zf-doctrine-audit.
 
