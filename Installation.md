@@ -26,7 +26,7 @@ See [Configuration](Configuration) for more information on the other configurati
 Audit Schema
 -------------------
 
-The tools provided by (`doctrine/doctrine-orm-module`)[https://github.com/doctrine/DoctrineModule] work only on the default object manager so `zf-doctrine-audit` has it's own schema-tool.  Before continuing your target object manager database must have all the tables in the schema in the database.
+The tools provided by [`doctrine/doctrine-orm-module`](https://github.com/doctrine/DoctrineModule) work only on the default object manager so `zf-doctrine-audit` has it's own schema-tool.  Before continuing your target object manager database must have all the tables in the schema in the database.
 
 This command will dump the schema diff for the audit object manager.  It does not act directly on the database.
 ```sh
