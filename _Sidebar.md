@@ -2,6 +2,8 @@ The Basics
 ----------
 [Home](Home)
 
+[Installation](Installation)
+
 [Configuration](Configuration)
 
 [Audit Database and Object Manager](Audit Database and Object Manager)
