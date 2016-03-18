@@ -1,5 +1,3 @@
-This page deals with the audit entity manager and the entities it audits.  
-
 Audit Object Manager (AOM)
 --------------------------
 
