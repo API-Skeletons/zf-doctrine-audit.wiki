@@ -25,7 +25,10 @@ Advanced
 [Internals](Internals)
 
 
-Ephemera
+Ephemera (Limitations)[Limitations]
 --------
 
-[Limitations](Limitations)
+[ManyToMany](ManyToMany)
+
+[Column Management](Column Management)
+
