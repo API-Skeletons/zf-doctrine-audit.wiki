@@ -19,6 +19,13 @@ Not So Basic
 
 Advanced
 -----------
+
 [Audit Schema](Audit Schema)
 
 [Internals](Internals)
+
+
+Ephemera
+--------
+
+[Limitations](Limitations)
