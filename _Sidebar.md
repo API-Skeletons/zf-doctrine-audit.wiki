@@ -12,6 +12,8 @@ The Basics
 Not So Basic
 ------------
 
+[Audit Entites](Audit Entities)
+
 [Epoch](epoch)
 
 
