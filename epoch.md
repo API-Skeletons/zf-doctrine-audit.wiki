@@ -1,6 +1,6 @@
 zf-doctrine-audit may be applied to a pre-existing database.  Also, once implemented, you may remove the audit log for archive and prime the audit record with the current database.
 
-This is accomplished by creating an epoch.  An epoch is an audit record for the database as it exists at a given point in time.  This is not the same as tagging an audit.  An epoch should only happen when the audit database Revision, RevisionEntity, and RevisionEntityIdentifierValue data is empty.
+This is accomplished by creating an epoch.  An epoch is an audit record for the database as it exists at a given point in time.  An epoch should only happen when the audit database Revision, RevisionEntity, and RevisionEntityIdentifierValue data is empty.
 
 
 Step a
