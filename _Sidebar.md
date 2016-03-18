@@ -1,6 +1,6 @@
 The Basics
 ----------
-[Home](zf doctrine audit)
+[Home](Home)
 
 [Configuration](Configuration)
 
