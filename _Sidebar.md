@@ -6,7 +6,7 @@ The Basics
 
 [Configuration](Configuration)
 
-[Audit Database and Object Manager](Audit Database and Object Manager)
+[Audit Object Manager](Audit Object Manager)
 
 [Revision Comment](Revision Comment)
 
