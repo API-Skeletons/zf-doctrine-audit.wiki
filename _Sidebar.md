@@ -25,7 +25,7 @@ Advanced
 [Internals](Internals)
 
 
-Ephemera (Limitations)[Limitations]
+Ephemera
 --------
 
 [ManyToMany](ManyToMany)
