@@ -10,7 +10,7 @@ The approach zf-doctrine-audit uses is to leverage a second entity manager to cr
 A little history
 ----------------
  
-Originally this project was a fork of SimpleThings before it was a Symfony bundle.  A new tool, SoliantEntityAudit was created in 2012 to work like SimpleThings for Zend Framework 2.  This was forked to zf-doctrine-audit and refactored top to bottom.
+Originally this project was a fork of SimpleThings before it was a Symfony bundle.  A new tool, SoliantEntityAudit was created in 2012 to work like SimpleThings for Zend Framework 2.  This was forked to zf-doctrine-audit and refactored top to bottom in 2016.
 
 
 Download Composer
