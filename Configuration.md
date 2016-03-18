@@ -26,10 +26,10 @@ Entity Routing Information
 If provided as keys to the `entities` array a link to the canonical url for the data will be provided by `zf-doctrine-audit-view`.  
 
 ```php
-'Db\Entity\song' => array(
+'Db\Entity\Artist' => array(
     'route' => 'default',
     'defaults' => array(
-        'controller' => 'song',
+        'controller' => 'artist',
         'action' => 'detail',
     ),
 ),
