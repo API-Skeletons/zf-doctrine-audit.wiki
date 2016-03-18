@@ -24,9 +24,9 @@ Currently only MySQL is supported and your audit database and target database mu
 Step 3
 ------
 
-Run this command to create a set of stored procedures to audit the entire database
+Run this command to create a set of stored procedures to audit the entire existing database
 ```sh
-php index.php zf-doctrine-audit:epoch:import --mysql> epoch.sql
+php index.php zf-doctrine-audit:epoch:import --mysql > epoch.sql
 
 mysql -u root -p123 audit < epoch.sql
 ```
