@@ -6,7 +6,7 @@ This is accomplished by creating an epoch.  An epoch is an audit record for the 
 Step a
 -------
 
-If you are archiving an existing audit database you might set they auto increment values of the Revision, RevisionEntity, and RevisionEntityIdentifierValue tables in series with your last audit.  This way you can continue to archive audit databases and have an on-going audit log so combining the audit archives is possible
+If you are archiving an existing audit database you might set they auto increment values of the Revision, RevisionEntity, and RevisionEntityIdentifierValue tables in series with your last audit.  This way you can continue to archive audit databases and have an on-going audit log so combining the audit archives is possible.
 
 
 Step 1
