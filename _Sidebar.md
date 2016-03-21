@@ -16,7 +16,7 @@ Not So Basic
 
 [Audit Entites](Audit Entities)
 
-[Epoch](epoch)
+[Epoch](Epoch)
 
 [Target Schema Changes](Target Schema Changes)
 
