@@ -6,4 +6,4 @@ an auditor but browsing the audit log is rather difficult.
 
 The approach zf-doctrine-audit uses is to leverage a second entity manager to create auditing through real Doctrine entities.  This approach allows you to traverse the audit entities in the same way you use Doctrine entities already.
 
-
+There is a path for target schema changes by disabling fields while keeping their audit history.  
