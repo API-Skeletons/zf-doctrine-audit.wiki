@@ -34,6 +34,4 @@ Ephemera
 
 [ManyToMany](ManyToMany)
 
-[Column Management](Column Management)
-
 [Project History](Project History)
