@@ -36,5 +36,3 @@ If provided as keys to the `entities` array a link to the canonical url for the 
 ```
 
 This will provide a link using the default route provided by [zendframework/skeleton-application](https://packagist.org/packages/zendframework/skeleton-application).
-
-Continue to [Audit Database and Object Manager](Audit Database and Object Manager)
