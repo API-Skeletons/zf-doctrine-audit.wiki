@@ -18,7 +18,7 @@ Not So Basic
 
 [Epoch](epoch)
 
-[Managing Target Schema Changes](Managing Target Schema Changes)
+[Target Schema Changes](Target Schema Changes)
 
 
 Advanced
