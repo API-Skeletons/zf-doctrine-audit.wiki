@@ -5,13 +5,22 @@ Entity Relationship Diagram created with [Skipper](https://skipper18.com)
 Fixtures
 ========
 
-These four entities are populated using the `php index.php zf-doctrine-audit:data-fixture:import` tool.  Once populated their data does not change unless a change happens to the target schema.
-
-
 RevisionType
 -------------
 
 This fixture is one of insert, update, delete, [epoch](epoch).  This is the type of action a RevisionEntity audits when created.
+
+
+Field Status
+------------
+
+One of active or inactive.  This status toggles the auditing of a specific Field through the FieldRevision.
+
+
+Mapping
+=======
+
+These four entities are populated using the `php index.php zf-doctrine-audit:data-fixture:import` tool.  Once populated their data does not change unless a change happens to the target schema.
 
 
 AuditEntity
@@ -30,6 +39,18 @@ Identifier
 ----------
 
 Stores primary key identifier field and column information for each TargetEntity.  
+
+
+Field
+-----
+
+For each audited field this contains a record.  Auditing of Fields is toggled through FieldRevision.
+
+
+Field Revision
+--------------
+
+When fields are removed from auditing they are deactivated.  This allows you to see audit data based on revision number for changing entity definitions over time.
 
 
 Audit Metadata
