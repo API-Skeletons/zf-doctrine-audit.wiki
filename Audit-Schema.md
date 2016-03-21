@@ -77,8 +77,8 @@ RevisionEntityIdentifierValue
 Stores the Identifier values for a RevisionEntity by linking an Identifier to a RevisionEntity.
 
 
-Audit Entities
-==============
+Revision Entities
+=================
 
 For every target entity configured a [new entity and table](Audit Internals) is created for the audit object manager.  These audit entities mirror the column name and data type for each column in the target database and do **not** have the same referential integrity or indexes.  You may directly interact with these though the audit object manager.  To find a mapping use the AuditEntity relationship with TargetEntity.
 
