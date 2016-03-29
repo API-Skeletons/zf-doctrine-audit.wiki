@@ -33,9 +33,9 @@ $queryBuilder = $auditObjectManager->createQueryBuilder();
 $queryBuilder->select('user')
     ->from($auditEntityClassName, 'user')
     ->innerJoin('user.revisionEntity', 'revisionEntity')
-    ->andWhere('id = :id')
+    ->andWhere($queryBuilder->expr()->eq('id', ':id'))
     ->setParameter('id', 1)
-    ->orderBy('revisionEntity.id', 'DESC')
+    ->addOrderBy('revisionEntity.id', 'DESC')
     ->setMaxResults(1)
     ;
 
