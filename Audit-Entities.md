@@ -12,7 +12,7 @@ Generated Entities
 
 Entities in the `ZF\Doctrine\Audit\RevisionEntity` namespace are generated from the list of entities in the [configuration](Configuration).  The entity name is created by replacing the namespace delimiter with an underscore.  
 
-So, and audited entity with class name `Database\Entity\User` becomes RevisionEntity `ZF\Doctrine\Audit\RevisionEntity\Database_Entity_User`.
+So, an audited entity with class name `Database\Entity\User` becomes RevisionEntity `ZF\Doctrine\Audit\RevisionEntity\Database_Entity_User`.
 
 See the [AuditEntityRepository](https://github.com/API-Skeletons/zf-doctrine-audit/blob/master/src/Repository/AuditEntityRepository.php#L9) for the code.  Use this repository method if you need to find the audit entity class name in code from an entity class.
 
