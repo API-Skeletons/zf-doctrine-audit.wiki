@@ -24,7 +24,10 @@ Because the AOM is an object manager there's no limit to what you can do with th
 
 ```php
 $entityClassName = get_class($userEntity);
-$auditEntityClassName = $auditObjectManager->getRepository('ZF\Doctrine\Audit\Entity\AuditEntity')->generateClassName($entityClassName);
+$auditEntityClassName = $auditObjectManager
+    ->getRepository('ZF\Doctrine\Audit\Entity\AuditEntity')
+    ->generateClassName($entityClassName)
+    ;
 
 $queryBuilder = $auditObjectManager->createQueryBuilder();
 $queryBuilder->select('user')
