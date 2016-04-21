@@ -2,6 +2,8 @@ The Basics
 ----------
 [Home](Home)
 
+[Console Commands](Console Commands)
+
 [Installation](Installation)
 
 [Configuration](Configuration)
