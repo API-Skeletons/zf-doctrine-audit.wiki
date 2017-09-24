@@ -1,4 +1,4 @@
-zf-doctrine-audit
+this documentation is out of date.  Stay tuned for new docs.
 =================
 
 Auditing for Doctrine entities has been a task of logging for years.  The fine project [simplethings/entity-audit-bundle](https://github.com/simplethings/EntityAudit) was the first entity logging for Doctrine I encountered.  They call it 
